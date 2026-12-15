@@ -6,7 +6,8 @@ Builds of the gta6-ugc-mp launcher for Windows. The source isn't here.
 
 1. Run the installer. It isn't signed with a Windows certificate yet, so
    SmartScreen may warn: choose *More info*, then *Run anyway*.
-2. The first start downloads the in-game UI, about 190 MB. That happens once.
+2. The launcher opens by itself and downloads the in-game UI, about 190 MB.
+   That happens once.
 3. Pick *Connect to IP* and type the address your host gave you.
 
 After that the launcher updates itself when it starts and before it joins a
