@@ -4,6 +4,8 @@ The public distribution hub for **gta6-ugc-mp**, an independent multiplayer fram
 
 This repository hosts Windows downloads, release notes, launcher update feeds, the in-game UI runtime and the public mod catalogue. The framework's source code is maintained separately. The project is in active development.
 
+**[Read the guide](https://meta-hub.github.io/ugc-docs/)** to join a server, run your own or write Lua resources for one.
+
 ## Downloads
 
 Choose **Stable** for tested releases or **Beta** to try the latest changes and help test the framework.
@@ -46,6 +48,8 @@ Players download the resources they need when connecting to a server. Keep your 
 ## Mods and resources
 
 Server owners can browse the mod catalogue from the server launcher's **Mods** page, install resources from public GitHub repositories and manage their updates.
+
+To write your own, start with [Your first resource](https://meta-hub.github.io/ugc-docs/guide/getting-started). The guide also covers [add-on cars](https://meta-hub.github.io/ugc-docs/guide/add-on-cars) and [add-on weapons](https://meta-hub.github.io/ugc-docs/guide/add-on-weapons), and has the full API reference.
 
 Resource developers can publish their Lua resources on GitHub and [submit a mod listing request](https://github.com/meta-hub/gta6-ugc-mp-releases/issues/new?title=Mod%20listing%20request) for inclusion in the curated catalogue. Include the repository URL and a description of the resource.
 
